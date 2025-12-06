@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "563844962438",
+    "project_id": "lawyerapp-a5d7a",
+    "storage_bucket": "lawyerapp-a5d7a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563844962438:android:19ad59f4c09d2cce111907",
+        "android_client_info": {
+          "package_name": "com.Arsolutions"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXdTQwaRNPi-isbVl99bGYKrP-_-vSvfY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
